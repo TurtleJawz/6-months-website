@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our 6-Month Anniversary</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8F9FA;
+        }
+        .timeline-container {
+            position: relative;
+            padding: 2rem 0;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .timeline-container::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: #d1d5db; /* gray-400 */
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+        }
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+        .timeline-item.left {
+            left: 0;
+        }
+        .timeline-item.right {
+            left: 50%;
+        }
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            right: -10px;
+            background-color: white;
+            border: 4px solid #F97316; /* orange-500 */
+            top: 25px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+        .timeline-item.right::after {
+            left: -10px;
+        }
+        .timeline-item.right {
+            padding-left: 90px;
+        }
+        .timeline-item.left {
+            padding-right: 90px;
+        }
+        .timeline-item::before {
+            content: " ";
+            height: 0;
+            position: absolute;
+            top: 22px;
+            width: 0;
+            z-index: 1;
+            right: 30px;
+            border: medium solid white;
+            border-width: 10px 0 10px 10px;
+            border-color: transparent transparent transparent white;
+        }
+        .timeline-item.right::before {
+            left: 30px;
+            border-width: 10px 10px 10px 0;
+            border-color: transparent white transparent transparent;
+        }
+        .timeline-content {
+            padding: 20px 30px;
+            background-color: white;
+            position: relative;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease-in-out;
+        }
+        .timeline-content:hover {
+            transform: translateY(-5px);
+        }
+        .date {
+            font-weight: bold;
+            color: #4B5563; /* gray-600 */
+            margin-bottom: 0.5rem;
+        }
+        .title {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #1F2937; /* gray-900 */
+        }
+        .description {
+            color: #4B5563; /* gray-600 */
+            line-height: 1.5;
+        }
+        img {
+            border-radius: 8px;
+            width: 100%;
+            height: auto;
+            margin-top: 1rem;
+        }
+        
+        @media screen and (max-width: 600px) {
+            .timeline-container::after {
+                left: 31px;
+            }
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            .timeline-item.right {
+                left: 0%;
+                padding-left: 70px;
+            }
+            .timeline-item.left::after,
+            .timeline-item.right::after {
+                left: 15px;
+            }
+            .timeline-item.left::before,
+            .timeline-item.right::before {
+                left: 60px;
+                border-width: 10px 10px 10px 0;
+                border-color: transparent white transparent transparent;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 flex flex-col min-h-screen">
+    <div class="flex-grow">
+        <header class="bg-gradient-to-r from-orange-400 to-rose-500 py-16 text-center text-white rounded-b-3xl shadow-xl">
+            <div class="container mx-auto px-4">
+                <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-2">Our Story So Far ❤️</h1>
+                <p class="text-lg sm:text-xl font-light opacity-90">Six months of incredible moments with you.</p>
+            </div>
+        </header>
+
+        <main class="container mx-auto px-4 mt-8">
+            <div class="timeline-container">
+                <!-- #1 -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="date">February 14, 2025</div>
+                        <h2 class="title">The Day We Started Talking</h2>
+                        <p class="description">
+                            It was an ordinary and lonely Valentine's Day when I found the courage to talk to you. Your kindness pulled me in and for a moment, I thought it was just a prank by Enzo. Little did I know it was the start of something amazing.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- #2 -->
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="date">February 17, 2025</div>
+                        <h2 class="title">Our First Time Meeting</h2>
+                        <p class="description">
+                            Seeing you for the first time, it warmed my heart. To see the shell of a soul that was pure and kind, who was so pretty and joyful. No pictures were taken, but the memory is still fresh.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- #3 -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="date">February 19, 2025</div>
+                        <h2 class="title">Our First Photos</h2>
+                        <p class="description">
+                            It was the very first time I was invited to a photoshoot. I was nervous but seeing you calmed me down. I will never forget the poses we made and the reactions we got.
+                        <img src="images/our_pose.jpg">
+                    </div>
+                </div>
+
+                <!-- #4 -->
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="date">March 1, 2025</div>
+                        <h2 class="title">The First Of Many</h2>
+                        <p class="description">
+                            The day we finally heard each other sing. The day we became official. Even though my heart decided way before, it relieved me to know that you've decided as well. I love you, Kristine. 
+                        </p>
+                        <img src="images/ktv.jpg" alt="KTV and more!">
+                    </div>
+                </div>
+
+                <!-- #5 -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="date"> April 1, 2025</div>
+                        <h2 class="title"> Our First Month Together</h2>
+                        <p class="description">
+                            Happy First Monthsary, My Love! We had ramen then we met up with my friends for the first time. I loved spending time with you even if it was short. I didn't regret choosing to go with you before you left because I wanted you to be safe.
+                        </p>
+                        <img src="images/caught_in_480.jpg" alt="Caught in the act">
+                    </div>
+                 </div>
+
+                <!-- #6 -->
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="date"> May 1, 2025</div>
+                        <h2 class="title"> Our Second Month</h2>
+                        <p class="description">
+                            It felt like April passed by so fast. We were already two months in our relationship. You gave me a turtle plushie, but my favorite gift was the first photo you took of yourself in my phone. Yiieee~
+                        </p>
+                        <img src="images/you.jpg" alt="My beautiful girlfriend">
+                    </div>
+                 </div>
+
+                <!-- #7 -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="date"> June 1, 2025</div>
+                        <h2 class="title"> Our First Dance</h2>
+                        <p class="description">
+                            We went to church together, and we danced to a special song. I wish we had recorded it but it's there within our hearts. "We belong. We understand. All along."
+                        </p>
+                        <img src="images/ricochet.jpg" alt="You pic me, I pic you.">
+                    </div>
+                 </div>
+
+                <!-- #8 -->
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="date"> July 1, 2025</div>
+                        <h2 class="title"> Two In One Special</h2>
+                        <p class="description">
+                            Happy Birthday, Kristine! I still felt bad that you had to see me angry during this day. But I'm glad that you were patient. I'm glad you loved me while I was vulnerable. I love you so much.
+                        </p>
+                        <img src="images/us.jpg" alt="Us!">
+                    </div>
+                 </div>
+
+                <!-- #9 -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="date"> August 1, 2025</div>
+                        <h2 class="title"> Pink and Orange</h2>
+                        <p class="description">
+                            This felt like ages ago, but it was just last month. So many things have happened since our relationship and I look forward to the rest of it with you, my love.
+                        </p>
+                        <img src="images/your_smile.jpg" alt="That perfect smile">
+                    </div>
+                 </div>
+                
+            </div>
+
+            <!-- My message -->
+            <div class="bg-white rounded-3xl p-8 sm:p-12 my-12 text-center shadow-xl">
+                <h2 class="text-3xl font-bold mb-4 text-rose-600">My Dearest Kristine,</h2>
+                <p class="text-xl leading-relaxed text-gray-700">
+                    You showed me what true love is. It wasn't all hugs and kisses, it was also the conflicts and struggles. It wasn't just us, it was you and me, facing our own lives. But we faced it together. Your love is not one I've seen in movies, or heard in songs, or read in books. Your love is yours, and nothing compares to it. We're on the halfway point of our first year together, and I'm excited. I hope this website serves as a time capsule of sort, where we can both look back to after 6 more months and we can see how much we've grown since then. I love you so much, Kristine. Happy 6th Monthsary.
+                </p>
+                <div class="mt-6 text-2xl font-semibold text-gray-800">
+                    <span class="text-orange-500">&hearts;</span> Rian
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="bg-gray-900 text-white text-center py-4 mt-8 rounded-t-3xl">
+        <p>&copy; 2025 Our Story. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
